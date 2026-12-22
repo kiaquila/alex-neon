@@ -4,7 +4,7 @@
   "private": true,
   "description": "Alex Neon — premium dark redesign of the «ИИ по делу» AI-training landing",
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=22.19.0"
   },
   "type": "module",
   "overrides": {
@@ -23,6 +23,6 @@
     "stage:preview": "WRANGLER_WRITE_LOGS=false WRANGLER_LOG_PATH=.wrangler/wrangler.log wrangler versions upload"
   },
   "devDependencies": {
-    "wrangler": "4.171.0"
+    "wrangler": "4.173.1"
   }
 }
