@@ -28,7 +28,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22.18.0"
+          node-version: "22.19.0"
 
       - name: Install locked website dependencies
         run: npm ci --prefix website --ignore-scripts
@@ -47,7 +47,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22.18.0"
+          node-version: "22.19.0"
 
       - name: Install the locked guard dependency
         run: npm ci --ignore-scripts
@@ -90,7 +90,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
-          node-version: "22.18.0"
+          node-version: "22.19.0"
 
       - name: Require a Codex review of the current head
         env:

@@ -4,7 +4,7 @@
   "private": true,
   "description": "Alex Neon — premium dark redesign of the «ИИ по делу» AI-training landing",
   "engines": {
-    "node": ">=22.18.0"
+    "node": ">=22.19.0"
   },
   "type": "module",
   "overrides": {
